@@ -1,0 +1,6 @@
+out/
+out2/
+*.tar.gz
+.DS_Store
+node_modules/
+raw-assets/

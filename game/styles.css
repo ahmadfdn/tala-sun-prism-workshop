@@ -1,0 +1,58 @@
+/* Tala & the Sun-Prism Workshop — Offline golden-hour presentation shell */
+:root {
+  --bg-espresso: #1e130c;
+  --frame-brass: #b7823a;
+  --ink-cream: #fbf1dc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #342116 0%, var(--bg-espresso) 78%);
+  color: var(--ink-cream);
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#stage-shell {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+#game-canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  aspect-ratio: 16 / 9;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  box-shadow: 0 20px 56px rgba(10, 5, 2, 0.72);
+  background: #2b1a10;
+  cursor: none;
+  outline: none;
+}
+
+#game-canvas:focus-visible {
+  border-color: #ffd374;
+  box-shadow: 0 0 0 3px rgba(255, 211, 116, 0.4), 0 20px 56px rgba(10, 5, 2, 0.72);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+    transition: none;
+  }
+}
